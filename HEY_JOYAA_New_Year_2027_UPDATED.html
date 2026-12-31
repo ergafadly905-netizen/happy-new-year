@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b1b">
+<title>Selamat Tahun Baru, Joyaaa!</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--bg:#090b1b;--panel:rgba(22,25,52,.72);--line:rgba(255,255,255,.12);--text:#f7f5ff;--muted:#aaaac4;--pink:#ff78b7;--violet:#9d8cff;--cyan:#7de8f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 15%,#25204d 0,transparent 38%),radial-gradient(ellipse at 85% 60%,#20234b 0,transparent 35%),var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden}button{font:inherit;cursor:pointer}#stars,#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}#stars{z-index:0}#confetti{z-index:8}.noise{position:fixed;inset:0;pointer-events:none;opacity:.035;z-index:1;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+main{position:relative;z-index:2}.topbar{max-width:1120px;margin:auto;padding:25px 24px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:'Space Grotesk';font-weight:700;letter-spacing:.12em;font-size:13px}.brand span{color:var(--pink)}.music{border:1px solid var(--line);background:#ffffff0b;color:#fff;border-radius:999px;padding:10px 15px;font-size:12px;backdrop-filter:blur(12px)}.music:hover,.btn:hover{transform:translateY(-2px)}
+.hero{min-height:calc(100svh - 72px);display:grid;place-items:center;text-align:center;padding:55px 22px 100px;position:relative}.hero-inner{max-width:850px}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:99px;padding:9px 14px;color:#d8d3ff;background:#ffffff08;font-size:11px;letter-spacing:.13em;text-transform:uppercase}.pulse{width:7px;height:7px;border-radius:50%;background:#77f0c2;box-shadow:0 0 15px #77f0c2}.hero h1{font:700 clamp(58px,12vw,126px)/.95 'Space Grotesk';letter-spacing:-.085em;margin:30px 0 18px}.hero h1 .joy{background:linear-gradient(100deg,#fff 5%,#ff9acb 45%,#a99aff 90%);color:transparent;background-clip:text}.hero p{color:var(--muted);font-size:clamp(15px,2vw,18px);line-height:1.8;max-width:550px;margin:0 auto}.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}.btn{border:0;border-radius:14px;padding:14px 20px;font-weight:700;font-size:13px;transition:.25s}.primary{color:#171329;background:linear-gradient(110deg,#ff9acb,#b6a8ff);box-shadow:0 10px 35px #b18bff33}.secondary{color:#fff;background:#ffffff0b;border:1px solid var(--line)}.scrollhint{position:absolute;bottom:25px;color:#777895;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+section.content{max-width:1000px;margin:0 auto;padding:85px 22px}.section-tag{color:var(--pink);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:800}.section-title{font:700 clamp(32px,6vw,54px)/1.08 'Space Grotesk';letter-spacing:-.05em;margin:12px 0}.section-desc{color:var(--muted);line-height:1.8;max-width:580px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:32px}.tile,.letter-card,.surprise-box{border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(18px);border-radius:22px;padding:24px;box-shadow:0 20px 70px #0002}.tile .emoji{font-size:27px}.tile h3{font:600 17px 'Space Grotesk';margin:17px 0 8px}.tile p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+.surprise-wrap{text-align:center}.surprise-box{max-width:650px;margin:30px auto 0;padding:34px}.surprise-face{font-size:44px;min-height:60px}.surprise-message{font:600 clamp(18px,3vw,24px)/1.45 'Space Grotesk';min-height:72px;margin:18px 0}.surprise-note{font-size:12px;color:var(--muted)}
+.letter-area{display:grid;place-items:center;padding-top:25px}.envelope{width:min(340px,85vw);height:220px;position:relative;cursor:pointer;filter:drop-shadow(0 25px 35px #0005);transition:.3s}.envelope:hover{transform:translateY(-6px)}.env-back{position:absolute;inset:0;background:linear-gradient(135deg,#7669c7,#c17bb4);border-radius:12px}.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#a28be9,#e69ac4);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:12px}.env-flap{position:absolute;inset:0;background:linear-gradient(145deg,#d1a8f5,#8e83dc);clip-path:polygon(0 0,100% 0,50% 58%);transform-origin:top;transition:transform .8s;z-index:3}.seal{position:absolute;z-index:4;left:50%;top:57%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:#fff0f7;color:#a44e83;display:grid;place-items:center;font-size:21px;box-shadow:0 5px 20px #593c7a55}.envelope.open .env-flap{transform:rotateX(180deg);z-index:0}.envelope.open{cursor:default}.tap-label{font-size:12px;color:var(--muted);margin-top:20px}
+.letter{display:none;max-width:680px;margin:30px auto 0;text-align:left;padding:clamp(24px,5vw,42px);border:1px solid #ffffff20;border-radius:22px;background:linear-gradient(145deg,#fffaf4,#f4eafa);color:#302943;box-shadow:0 25px 80px #0005;animation:rise .7s both}.letter.show{display:block}.letter .date{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#967d9e}.letter h3{font:700 27px 'Space Grotesk';margin:15px 0}.letter p{font-size:14px;line-height:1.9;color:#51465e}.letter .sign{font-weight:800;color:#a14f83;margin-top:25px}
+footer{text-align:center;padding:45px 20px 55px;color:#777895;font-size:11px}footer strong{color:#c4baff}
+.toast{position:fixed;z-index:12;left:50%;bottom:25px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#f8f4ff;color:#252039;padding:12px 18px;border-radius:12px;font-size:12px;font-weight:700;box-shadow:0 10px 35px #0005;transition:.3s}.toast.show{opacity:1;transform:translate(-50%,0)}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}@keyframes float{50%{transform:translateY(-12px)}}@media(max-width:700px){.grid{grid-template-columns:1fr}.tile{display:flex;gap:16px;align-items:flex-start}.tile h3{margin-top:2px}.hero{min-height:calc(90svh - 60px)}section.content{padding:65px 20px}.surprise-box{padding:25px 18px}.topbar{padding:20px}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas><canvas id="confetti"></canvas><div class="noise"></div>
+<main>
+<header class="topbar"><div class="brand">A LITTLE <span>✦</span> SURPRISE</div><button class="music" id="musicBtn">♫ Musik: OFF</button></header>
+<section class="hero" id="home">
+ <div class="hero-inner">
+  <div class="eyebrow"><i class="pulse"></i> a tiny new year surprise · 2027</div>
+  <h1>Selamat Tahun<br><span class="joy">Baru, Joyaaa!</span></h1>
+  <p>Hei, Joyaa! Sebelum tahun ini benar-benar berakhir, ada sedikit pesan yang ingin aku sampaikan. Semoga tahun baru ini membawa banyak hal baik buatmu.</p>
+  <div class="hero-actions"><button class="btn primary" id="startBtn">Oke, aku penasaran ✨</button><button class="btn secondary" id="fireBtn">Coba pencet ini 🎆</button></div>
+ </div><div class="scrollhint">SCROLL PELAN-PELAN ↓</div>
+</section>
+<section class="content" id="moments">
+ <div class="section-tag">01 / Pesan untukmu</div><h2 class="section-title">Sedikit harapan di tahun 2027.</h2><p class="section-desc">Ana sawetara pesen cilik sing tak siapke kanggo ngancani awal tahunmu.</p>
+ <div class="grid">
+  <article class="tile"><div class="emoji">🎉</div><div><h3>01 · Harapan untuk Tahun Barumu</h3><p>Selamat tahun baru, Joyaa! Mugo-mugo kabeh sing lagi kok usahakake iso lancar lan iso kecapai. Semoga tahun 2027 dadi tahun terbaik kanggo awakmu. Kabeh masalah mugo-mugo diilangi neng tahun anyar iki.</p></div></article>
+  <article class="tile"><div class="emoji">🗂️</div><div><h3>02 · Untuk Hari-Hari ke Depan</h3><p>Mugo-mugo urusan PKL-mu lancar terus. Tahun 2027 awakmu kudu mempersiapkan diri menghadapi pelanggan-pelanggan ngeyel. Ojo lali jaga kesehatan ben siap menghadapi hari-hari sing melelahkan. Tahun iki PKL kudu luwih semangat yaaa......</p></div></article>
+  <article class="tile"><div class="emoji">🌷</div><div><h3>03 · Satu Hal Lagi</h3><p>Mugo-mugo tahun iki kowe luwih kerep nemoni dina-dina sing nyenengake, ketemu wong apik, terus oleh kesempatan anyar. Sing penting tetep semangat lan nikmati prosesmu.</p></div></article>
+  <article class="tile"><div class="emoji">💬</div><div><h3>04 · Sedikit Pesan Dariku</h3><p>Makasih wis dadi salah siji wong sing nemani aku ngobrol. Maaf lek aku sering ngganggu waktumu. Mugo-mugo tahun anyar iki nggawa akeh cerita apik kanggo kowe.</p></div></article>
+ </div>
+</section>
+<section class="content surprise-wrap">
+ <div class="section-tag">02 / Random happiness generator</div><h2 class="section-title">Butuh sedikit hiburan?</h2><p class="section-desc" style="margin:auto">Tekan tombolnya. Isinya random, seperti jalan pikiran kita saat belum tidur.</p>
+ <div class="surprise-box"><div class="surprise-face" id="surpriseEmoji">🎁</div><div class="surprise-message" id="surpriseMessage">Tekan tombol di bawah untuk membuka pesan random.</div><div class="surprise-note">warning: tingkat ke-random-an tidak dijamin</div><button class="btn primary" id="randomBtn" style="margin-top:22px">Kasih aku kejutan!</button></div>
+</section>
+<section class="content" id="letterSection">
+ <div class="section-tag">03 / One little letter</div><h2 class="section-title">Ada surat buat kamu.</h2><p class="section-desc">Bagian paling penting disimpan di sini. Klik amplopnya untuk membuka pesan.</p>
+ <div class="letter-area"><div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Buka surat"><div class="env-back"></div><div class="env-flap"></div><div class="env-front"></div><div class="seal">✦</div></div><div class="tap-label" id="tapLabel">TAP TO OPEN · KLIK AMPLOP</div></div>
+ <article class="letter" id="letter"><div class="date">A note for Joyaa · 01 January 2027</div><h3>Hai, Joyaa! 💌</h3>
+ <p>Lek awakmu wis tekan bagean iki, berarti awakmu wis maca kabeh pesen sing tak siapke.</p>
+ <p>Sakjane ora ana sing terlalu penting sing pengin tak omongke. Aku mung pengin ngucapke makasih, mergo awakmu wis dadi teman cerita lan ngobrolku.</p>
+ <p>Mugo-mugo neng tahun anyar iki kabeh urusanmu iso luwih lancar, oleh akeh pengalaman sing berguna, lan mugo-mugo awakmu terus nduwe wektu luwih akeh kanggo nikmati dina-dinamu.</p>
+ <p>Lek ana kepinginan sing durung kesampaian neng tahun wingi, mugo-mugo tahun iki ana kesempatan kanggo mujudke kepinginanmu. Terutama keranjang-keranjange, mugo-mugo gek iso di-checkout. 😭</p>
+ <p>Semangat yaaa, ojo terlalu keras karo awakmu dhewe, ojo lali istirahat. Sing penting, ojo lali seneng-seneng. Ojo terlalu meksa awakmu yaaaa.</p>
+ <p>Selamat tahun baru, Joyaaaa!</p>
+ <p class="sign">— your prennnn</p>
+ <div class="date" style="margin-top:28px">Pesan penutup</div>
+ <p>Pokoke, selamat tahun baru. Maaf lek neng surat iki ana tulisan sing mungkin kurang, soale surat iki tak gawe mendadak. Semangatt terusss yaaaaa!</p></article>
+</section>
+<footer>MADE WITH ✦ AND A LITTLE EFFORT <br><strong>HAPPY NEW YEAR 2027, JOYAAA!</strong></footer>
+</main><div class="toast" id="toast">Surprise! 🎉</div>
+<script>
+const $=s=>document.querySelector(s);
+const toast=t=>{const el=$('#toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1900)};
+const surprises=[
+ ['🧋','Semoga minuman favoritmu selalu dingin dan masalah hidupmu jangan ikut-ikutan.'],
+ ['🐣','Pengumuman: kamu resmi mendapat izin untuk lebih sering bahagia tahun ini.'],
+ ['✨','Plot twist 2027: banyak hal baik ternyata sedang menuju kamu.'],
+ ['🍟','Semoga rezekimu lancar, tidurmu nyenyak, dan kentang gorengmu selalu banyak.'],
+ ['🫡','Reminder: kamu sudah berusaha sejauh ini. Jangan lupa apresiasi diri sendiri.'],
+ ['🎮','Achievement unlocked: berhasil melewati satu tahun lagi. Respect!'],
+ ['🌈','Semoga hari biasa pun punya alasan kecil untuk terasa istimewa.']
+];
+$('#randomBtn').onclick=()=>{let s=surprises[Math.floor(Math.random()*surprises.length)];$('#surpriseEmoji').textContent=s[0];$('#surpriseMessage').textContent=s[1];confettiBurst();};
+$('#startBtn').onclick=()=>{$('#moments').scrollIntoView({behavior:'smooth'});confettiBurst()};
+$('#fireBtn').onclick=()=>{confettiBurst(180);toast('BOOM! Semoga 2027 penuh hal baik! 🎆')};
+function openLetter(){if($('#envelope').classList.contains('open'))return;$('#envelope').classList.add('open');$('#tapLabel').textContent='SURAT TERBUKA ✨';setTimeout(()=>{$('#letter').classList.add('show');$('#letter').scrollIntoView({behavior:'smooth',block:'center'});confettiBurst(100)},650)}
+$('#envelope').onclick=openLetter;$('#envelope').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}};
+let audioCtx=null,osc=null,music=false;
+$('#musicBtn').onclick=()=>{try{if(!music){audioCtx=new(window.AudioContext||window.webkitAudioContext)();let gain=audioCtx.createGain();gain.gain.value=.025;gain.connect(audioCtx.destination);osc=audioCtx.createOscillator();osc.type='sine';osc.frequency.value=523.25;osc.connect(gain);osc.start();music=true;$('#musicBtn').textContent='♫ Musik: ON';toast('Nada kecil dinyalakan 🎵')}else{osc.stop();audioCtx.close();music=false;$('#musicBtn').textContent='♫ Musik: OFF'}}catch(e){toast('Audio tidak tersedia di browser ini')}}; 
+const star=$('#stars'),sc=star.getContext('2d');let W,H,stars=[];
+function resize(){W=star.width=innerWidth*devicePixelRatio;H=star.height=innerHeight*devicePixelRatio;star.style.width=innerWidth+'px';star.style.height=innerHeight+'px';stars=Array.from({length:110},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.5+.3,a:Math.random(),v:Math.random()*.012+.003}))}
+function drawStars(){sc.clearRect(0,0,W,H);stars.forEach(s=>{s.a+=s.v;if(s.a>1||s.a<0)s.v*=-1;sc.beginPath();sc.arc(s.x,s.y,s.r,0,Math.PI*2);sc.fillStyle=`rgba(230,225,255,${Math.max(.12,s.a)})`;sc.fill()});requestAnimationFrame(drawStars)}addEventListener('resize',resize);resize();drawStars();
+const cc=$('#confetti'),cx=cc.getContext('2d');let bits=[];
+function confettiBurst(n=90){cc.width=innerWidth*devicePixelRatio;cc.height=innerHeight*devicePixelRatio;for(let i=0;i<n;i++)bits.push({x:innerWidth*.5,y:innerHeight*.35,vx:(Math.random()-.5)*10,vy:Math.random()*-9-2,g:.18+Math.random()*.12,size:3+Math.random()*5,life:90+Math.random()*50,h:Math.random()*360})}
+function drawConfetti(){cx.clearRect(0,0,cc.width,cc.height);bits=bits.filter(b=>b.life-->0&&b.y<innerHeight+30);bits.forEach(b=>{b.x+=b.vx;b.y+=b.vy;b.vy+=b.g;b.vx*=.99;cx.fillStyle=`hsla(${b.h},90%,72%,${Math.min(1,b.life/35)})`;cx.fillRect(b.x*devicePixelRatio,b.y*devicePixelRatio,b.size*devicePixelRatio,(b.size*.65)*devicePixelRatio)});requestAnimationFrame(drawConfetti)}drawConfetti();
+</script>
+</body></html>
